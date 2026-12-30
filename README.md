@@ -21,3 +21,9 @@ lab/problem myself, and saved evidence here.
 
 ## Progress
 - [ ] Week 1 — Setup, Git, networking and Linux first steps
+
+## Current progress
+
+- Week 1 in progress
+- Completed: compiler, VS Code and Git setup
+- Current focus: Git basics and networking fundamentals.
